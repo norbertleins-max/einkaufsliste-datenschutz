@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Datenschutzerklärung – Einkaufsliste</title>
+<style>body{font-family:system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;line-height:1.55;color:#1b1b1f}h1{font-size:1.6rem}h2{font-size:1.2rem;margin-top:2rem}.todo{background:#fff3cd;padding:.1rem .35rem;border-radius:4px}table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:.3rem .6rem;text-align:left}</style></head>
+<body>
+<h1>Datenschutzerklärung für die App „Einkaufsliste“</h1>
+<p>Stand: 7. Dezember 2026</p>
+
+<h2>1. Kurz gesagt</h2>
+<ul>
+<li>Die App hat <b>kein Konto</b>, <b>keine Werbung</b>, <b>keine Analyse- oder Absturz-Dienste</b> und <b>keinen eigenen Server</b>.</li>
+<li>Deine Listen, Artikel und Rezepte liegen <b>nur auf deinen Handys</b>. Ich als Anbieter bekomme sie nicht.</li>
+<li>Nur wenn du Handys koppelst, werden Listen zwischen <b>deinen eigenen</b> Handys abgeglichen, immer verschlüsselt.</li>
+</ul>
+
+<h2>2. Verantwortlicher</h2>
+<p>Norbert Leins<br>Sebastiansweg 18<br>88339 Bad Waldsee, Deutschland<br>E-Mail: norbertleins@googlemail.com</p>
+
+<h2>3. Welche Daten die App verarbeitet</h2>
+<h3>3.1 Auf deinem Handy gespeichert (verlässt es nicht von selbst)</h3>
+<p>Einkaufslisten, Artikel (Name, Menge, Kategorie, Preis, Haken), Rezepte, Märkte und ihre Reihenfolge, Einstellungen (Design, Sprache, Trennwörter), den Gerätenamen für die Anzeige beim Abgleich, den Beginn der Testzeit und den Kaufstatus. Die App erlaubt keine Cloud-Sicherung dieser Daten durch Android (<code>allowBackup</code> ist aus). <b>Private Listen</b> werden nie abgeglichen.</p>
+<p>Löschen: Listen und Rezepte lassen sich in der App löschen. Alle Daten verschwinden, wenn du die App deinstallierst oder in den Android-Einstellungen unter „Apps → Einkaufsliste → Speicher“ die Daten löschst.</p>
+
+<h3>3.2 Abgleich zwischen deinen Handys (nur nach Kopplung)</h3>
+<p>Du koppelst Handys per QR-Code. Dabei entsteht ein zufälliger Gruppenschlüssel, der nur auf deinen Handys liegt. Alle Listendaten werden mit diesem Schlüssel verschlüsselt (AES-256-GCM), bevor sie gesendet werden. Es gibt zwei Wege:</p>
+<ul>
+<li><b>Direkt in der Nähe (Nearby Connections, Google Play-Dienste).</b> Die Handys verbinden sich über Bluetooth/WLAN. Dafür braucht die App die Berechtigungen für Geräte in der Nähe und die Standort-Berechtigung (siehe Tabelle unten). Damit Google die Suche in der Nähe erlaubt, muss der Ortungsdienst des Handys eingeschaltet sein (Android verlangt das für Bluetooth-Suche). Den Standort liest und wertet die App <b>nicht</b> aus. Während der Verbindung sind der Gerätename und eine Gruppenkennung für Handys in der Nähe sichtbar. Die Nearby-Komponente stammt von Google; deren Datenverarbeitung richtet sich nach Googles Datenschutzerklärung.</li>
+<li><b>Über das Internet (optional, standardmäßig aus).</b> Du schaltest ihn selbst ein. Die verschlüsselten Daten laufen über den öffentlichen Dienst <b>ntfy.sh</b> (Betreiber: das ntfy-Projekt; dessen Datenschutzerklärung findest du unter docs.ntfy.sh/privacy, Datenschutz-Kontakt: privacy@mail.ntfy.sh). Der Dienst sieht die <b>IP-Adresse</b> deines Handys, den Zeitpunkt, die Größe der Nachrichten und ein aus dem Schlüssel abgeleitetes Themenkürzel, aber <b>nicht den Inhalt</b> der Listen. Nachrichten bleiben dort kurz zwischengespeichert (bei ntfy.sh etwa 12 Stunden). Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) durch das Einschalten; du kannst sie jederzeit durch Ausschalten widerrufen.</li>
+</ul>
+<p>Beim Abgleich sehen deine gekoppelten Handys außerdem die Gerätenamen und „zuletzt gesehen“ der anderen Handys.</p>
+<p><b>Hinweis:</b> Wer den QR-Code bzw. den Kopplungscode hat, kann den Gruppenschlüssel nutzen. Gib ihn nur an Handys weiter, die dir gehören oder denen du vertraust. „Kopplung aufheben“ in der App löscht den Schlüssel auf diesem Handy.</p>
+
+<h3>3.3 Spracheingabe</h3>
+<p>Beim Tippen auf das Mikrofon nutzt die App die Spracherkennung deines Handys (je nach Gerät Google oder Samsung, wenn möglich direkt auf dem Gerät). Die Mikrofon-Berechtigung wird nur dafür benutzt. Je nach Einstellung deines Handys kann die Erkennung Audio an den Anbieter der Spracherkennung senden; das liegt nicht im Einfluss der App. Die App selbst speichert keine Aufnahmen, sondern nur den erkannten Text als Artikel.</p>
+
+<h3>3.4 QR-Code scannen</h3>
+<p>Der Scan nutzt den Google Code Scanner (Google Play-Dienste). Die App erhält nur den gelesenen Code, keine Kamera-Berechtigung und keine Bilder.</p>
+
+<h3>3.5 Kauf der Vollversion</h3>
+<p>Nach 30 Tagen Testzeit ist die App gesperrt, bis die Vollversion gekauft wurde. Der Kauf läuft über <b>Google Play</b>. Zahlungsdaten bekomme ich nicht; die App fragt bei Google Play nur ab, ob für dein Google-Konto gekauft wurde. Die Testzeit wird nur auf deinem Handy gezählt. Rechtsgrundlage: Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO).</p>
+
+<h3>3.6 Benachrichtigung im Hintergrund (optional)</h3>
+<p>Wenn du „Im Hintergrund aktuell halten“ einschaltest, läuft ein Dienst mit einer Dauer-Benachrichtigung, damit der Internet-Abgleich bei geschlossener App weiterläuft. Er startet nach einem Neustart des Handys wieder. Es werden dabei keine zusätzlichen Daten erhoben.</p>
+
+<h3>3.7 Feedback</h3>
+<p>Der Knopf „Feedback senden“ öffnet nur deine E-Mail-App mit einem vorbereiteten Betreff und der App-/Android-Version. Du siehst den Text vor dem Senden. Es wird nichts automatisch übertragen. Wenn du mir schreibst, verarbeite ich deine Absenderadresse und den Inhalt, um zu antworten (Art. 6 Abs. 1 lit. f DSGVO).</p>
+
+<h2>4. Berechtigungen im Überblick</h2>
+<table>
+<tr><th>Berechtigung</th><th>Wofür</th></tr>
+<tr><td>Mikrofon</td><td>Spracheingabe</td></tr>
+<tr><td>Internet</td><td>Optionaler Abgleich über ntfy.sh; Abfrage des Kaufstatus bei Google Play</td></tr>
+<tr><td>Bluetooth, WLAN, Geräte in der Nähe, Standort (ungefähr/genau)</td><td>Direkter Abgleich über Nearby Connections. Google Play-Dienste verlangen die Standort-Berechtigung für die Bluetooth-Suche; die App liest, speichert und sendet keinen Standort.</td></tr>
+<tr><td>Zwischenablage (keine Berechtigung nötig)</td><td>Solange die App geöffnet ist, prüft sie, ob du eine Einkaufsliste oder ein Rezept kopiert hast, und bietet den Import an. Der Text wird nur auf dem Handy ausgewertet, nicht gespeichert und nicht übertragen. Abschaltbar in den Einstellungen.</td></tr>
+<tr><td>Benachrichtigungen, Vordergrunddienst, Start nach dem Hochfahren</td><td>Optionaler Hintergrund-Abgleich</td></tr>
+</table>
+
+<h2>5. Weitergabe an Dritte</h2>
+<p>Ich gebe keine Daten zu Werbe- oder Analysezwecken weiter. Technisch beteiligt sind nur Google (Play-Dienste, Play Store, ggf. Spracherkennung) und, wenn du ihn einschaltest, ntfy.sh. Eine Übermittlung in Drittländer (z. B. USA) kann dabei vorkommen; darauf habe ich keinen Einfluss.</p>
+
+<h2>6. Deine Rechte</h2>
+<p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Da ich keine Listen- oder Kontodaten von dir habe, kann ich dir dazu meist nur Auskunft über Feedback-Mails geben. Deine App-Daten kontrollierst du selbst auf deinem Handy (siehe 3.1).</p>
+
+<h2>7. Kinder</h2>
+<p>Die App richtet sich an Erwachsene und sammelt keine Daten von Kindern.</p>
+
+<h2>8. Änderungen</h2>
+<p>Ändert sich die App so, dass sich die Datenverarbeitung ändert (z. B. neue Dienste), passe ich diese Erklärung an und nenne das Datum oben.</p>
+</body></html>
